@@ -1,15 +1,15 @@
 <div align="center">
 
-# Hi, I'm Shikhar Dubey 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=190&section=header&text=Shikhar%20Dubey&fontSize=54&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%2FML%20Researcher%20%C2%B7%20PhD%20%40%20IIT%20Mandi&descAlignY=58&descSize=20" alt="Shikhar Dubey, AI/ML Researcher, PhD at IIT Mandi" width="100%" />
 
-### AI/ML Researcher · PhD, IIT Mandi
-**OCR & Document Intelligence · Graph Neural Networks · Multimodal AI · Medical AI**
+<a href="https://shikhar2004-prog.github.io/portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=8B9BFF&center=true&vCenter=true&width=760&lines=Making+OCR+verifiable+and+trustworthy;Graph+Neural+Networks+%C2%B7+Multimodal+AI+%C2%B7+Medical+AI;Shifting+towards+Computational+Optimization;Open+to+summer+schools+and+exchange+programs" alt="Typing animation of research themes" /></a>
 
-*Making recognition systems verifiable, reliable and trustworthy.*
+**OCR & Document Intelligence · Graph Neural Networks · Multimodal AI · Medical AI · Optimization**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shikhar2004--prog.github.io-6C7BFF?style=for-the-badge&logo=githubpages&logoColor=white)](https://shikhar2004-prog.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-6C7BFF?style=for-the-badge&logo=githubpages&logoColor=white)](https://shikhar2004-prog.github.io/portfolio/)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=hbCLNJEAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shikhar%20Dubey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shikhar-dubey-94204b222)
+![Best Paper](https://img.shields.io/badge/%F0%9F%8F%86-Best%20Paper%20%C2%B7%20BHASHA%20AACL--IJCNLP%202025-FFB000?style=for-the-badge)
 
 </div>
 
@@ -20,6 +20,20 @@
 I am a **PhD student in Computer Science and Engineering at IIT Mandi**, working under **Dr. Parimala Kancharla**, where I am exploring computational optimization and the medical domain. Before that I did my M.Tech (Research) at IIT Mandi and was a **Project Associate on the BharatGen Project** (Feb 2025 – Apr 2026).
 
 My research asks a simple question about document AI: *when an OCR system hands back a string, how do we know whether to believe it?* I approach it with graph neural networks, weak supervision and statistical guarantees.
+
+## 🚀 What I'm up to right now
+
+- 🔀 **Shifting my research towards Computational Optimization**, alongside the medical domain, under Dr. Parimala Kancharla (PhD, IIT Mandi).
+- 🧠 Finishing a stream of OCR-verification and vision-language papers (see below).
+- 🌍 **Ready to explore summer schools and exchange programs.** If you run one, or know of one in optimization, medical AI, document intelligence or multimodal learning, I'd love to hear about it.
+
+## 🤝 Open to
+
+| 🎓 Summer schools | ✈️ Exchange programs | 🤝 Collaborations |
+|:---:|:---:|:---:|
+| Optimization · Medical AI · Multimodal learning | Research visits and student exchange | Reliable document AI and medical imaging |
+
+📬 Reach me through my [portfolio](https://shikhar2004-prog.github.io/portfolio/#contact) or [LinkedIn](https://linkedin.com/in/shikhar-dubey-94204b222).
 
 ## 📊 Research at a glance
 
@@ -87,5 +101,7 @@ Seven more manuscripts on OCR verification, vision-language models and medical r
 <div align="center">
 
 📍 IIT Mandi, India &nbsp;·&nbsp; 🌐 [shikhar2004-prog.github.io/portfolio](https://shikhar2004-prog.github.io/portfolio/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" alt="" width="100%" />
 
 </div>
