@@ -58,8 +58,22 @@ Seven more manuscripts on OCR verification, vision-language models and medical r
       <sub><b>Best Paper Award</b><br />BHASHA Workshop, AACL-IJCNLP 2025</sub>
     </td>
     <td align="center" width="33%">
+      <img src="https://shikhar2004-prog.github.io/portfolio/photos/aacl-mumbai.jpg" alt="At IJCNLP-AACL 2025 in Mumbai" /><br />
+      <sub><b>IJCNLP-AACL 2025</b><br />Mumbai, December 20–24</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://shikhar2004-prog.github.io/portfolio/photos/aacl-stage.jpg" alt="On stage at IJCNLP-AACL 2025" /><br />
+      <sub><b>On stage</b><br />IJCNLP-AACL 2025</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
       <img src="https://shikhar2004-prog.github.io/portfolio/photos/icvgip-workshop-talk.jpg" alt="Workshop speaker at ICVGIP, IIT Mandi" /><br />
       <sub><b>Workshop Speaker</b><br />ICVGIP, IIT Mandi</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://shikhar2004-prog.github.io/portfolio/photos/mbcc-presenting.jpg" alt="Presenting FOCUS at MBCC 2025, IIT Mandi" /><br />
+      <sub><b>Presenting FOCUS</b><br />MBCC 2025, IIT Mandi</sub>
     </td>
     <td align="center" width="33%">
       <img src="https://shikhar2004-prog.github.io/portfolio/photos/mbcc-award.jpg" alt="Research Paper Award for FOCUS at MBCC 2025, IIT Mandi" /><br />
