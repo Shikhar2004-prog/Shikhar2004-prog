@@ -21,7 +21,7 @@ I am a **PhD student in Computer Science and Engineering at IIT Mandi**, working
 
 My research asks a simple question about document AI: *when an OCR system hands back a string, how do we know whether to believe it?* I approach it with graph neural networks, weak supervision and statistical guarantees.
 
-## 🚀 What I'm up to right now
+## 🚀 What I'm up to right now and Developing My research Interest
 
 - 🔀 **Shifting my research towards Computational Optimization**, alongside the medical domain, under Dr. Parimala Kancharla (PhD, IIT Mandi).
 - 🧠 Finishing a stream of OCR-verification and vision-language papers (see below).
