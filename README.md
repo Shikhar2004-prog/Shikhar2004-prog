@@ -46,8 +46,8 @@ My research asks a simple question about document AI: *when an OCR system hands 
 2. **Multi-Feature Graph Convolutional Network for Hindi OCR Verification** — *BHASHA Workshop, AACL-IJCNLP 2025* · 🏆 **Best Paper Award** · [paper](https://aclanthology.org/2025.bhasha-1.1/)
 3. **FOCUS: Facilitating Low-Resolution OCR Confirmation with Unsupervised Systems** — *MBCC 2025, IIT Mandi* · 🏅 **Research Paper Award** · [paper](https://link.springer.com/chapter/10.1007/978-3-032-19966-9_10)
 4. **UDP-GAT: Unsupervised OCR Verification via Data Programming and Graph Attention Networks** — *VISAPP 2027*
-5. **Right Answer, Wrong Pixels? — Matched-Twin Counterfactuals for Measuring and Training Evidence Use in Vision-Language Models** — *VISAPP 2027*
-6. **Pixels over Priors (PoP): Debiasing Vision-Language Readers of Degraded Devanagari Words** — *VISAPP 2027*
+5. **Right Answer, Wrong Pixels? — Matched-Twin Counterfactuals for Measuring and Training Evidence Use in Vision-Language Models** — *VISAPP 2027* · [paper](https://shikhar2004-prog.github.io/portfolio/papers/right-answer-wrong-pixels-visapp2027.pdf) · [code](https://github.com/Shikhar2004-prog/VISAPP2027-MATCH-Twins)
+6. **Pixels over Priors (PoP): Debiasing Vision-Language Readers of Degraded Devanagari Words** — *VISAPP 2027* · [paper](https://shikhar2004-prog.github.io/portfolio/papers/pixels-over-priors-visapp2027.pdf) · [code](https://github.com/Shikhar2004-prog/PoP-VISAPP2027)
 
 Five more manuscripts on OCR verification, vision-language models and medical report evaluation are under review, submitted or in revision. Full list on my [portfolio](https://shikhar2004-prog.github.io/portfolio/#publications).
 
@@ -65,7 +65,7 @@ Five more manuscripts on OCR verification, vision-language models and medical re
     </td>
     <td align="center" width="33%">
       <img src="https://shikhar2004-prog.github.io/portfolio/photos/aacl-stage.jpg" alt="On stage at IJCNLP-AACL 2025" /><br />
-      <sub><b>On stage</b><br />IJCNLP-AACL 2025</sub>
+      <sub><b>On stage</b><br />Mumbai, December 20–24</sub>
     </td>
   </tr>
   <tr>
