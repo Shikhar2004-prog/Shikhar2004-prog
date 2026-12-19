@@ -39,15 +39,17 @@ My research asks a simple question about document AI: *when an OCR system hands 
 
 | 🏆 Best Paper Award | ✅ Accepted papers | 📰 Journal-published | ⏳ Under review / submitted |
 |:---:|:---:|:---:|:---:|
-| **1** — BHASHA, AACL-IJCNLP 2025 | **4** | **1** — JIIP 2026 | **7** |
+| **1** — BHASHA, AACL-IJCNLP 2025 | **6** | **1** — JIIP 2026 | **5** |
 
 ### ✅ Accepted
 1. **LOCUS: Verifying OCR by Local Optimality over Counterfactual String Graphs** — *Journal of Innovative Image Processing (JIIP), 2026* · accepted & published · [code + demo](https://github.com/Shikhar2004-prog/LOCUS-OCR-Verification)
 2. **Multi-Feature Graph Convolutional Network for Hindi OCR Verification** — *BHASHA Workshop, AACL-IJCNLP 2025* · 🏆 **Best Paper Award**
 3. **FOCUS: Facilitating Low-Resolution OCR Confirmation with Unsupervised Systems** — *MBCC 2025, IIT Mandi* · 🏅 **Research Paper Award**
 4. **UDP-GAT: Unsupervised OCR Verification via Data Programming and Graph Attention Networks** — *VISAPP 2027*
+5. **Right Answer, Wrong Pixels? — Matched-Twin Counterfactuals for Measuring and Training Evidence Use in Vision-Language Models** — *VISAPP 2027*
+6. **Pixels over Priors (PoP): Debiasing Vision-Language Readers of Degraded Devanagari Words** — *VISAPP 2027*
 
-Seven more manuscripts on OCR verification, vision-language models and medical report evaluation are under review, submitted or in revision. Full list on my [portfolio](https://shikhar2004-prog.github.io/portfolio/#publications).
+Five more manuscripts on OCR verification, vision-language models and medical report evaluation are under review, submitted or in revision. Full list on my [portfolio](https://shikhar2004-prog.github.io/portfolio/#publications).
 
 ## 📸 Highlights
 
