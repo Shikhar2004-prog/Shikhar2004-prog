@@ -45,7 +45,7 @@ My research asks a simple question about document AI: *when an OCR system hands 
 1. **LOCUS: Verifying OCR by Local Optimality over Counterfactual String Graphs** — *Journal of Innovative Image Processing (JIIP), 2026* · accepted & published · [code + demo](https://github.com/Shikhar2004-prog/LOCUS-OCR-Verification)
 2. **Multi-Feature Graph Convolutional Network for Hindi OCR Verification** — *BHASHA Workshop, AACL-IJCNLP 2025* · 🏆 **Best Paper Award** · [paper](https://aclanthology.org/2025.bhasha-1.1/)
 3. **FOCUS: Facilitating Low-Resolution OCR Confirmation with Unsupervised Systems** — *MBCC 2025, IIT Mandi* · 🏅 **Research Paper Award** · [paper](https://link.springer.com/chapter/10.1007/978-3-032-19966-9_10)
-4. **UDP-GAT: Unsupervised OCR Verification via Data Programming and Graph Attention Networks** — *VISAPP 2027*
+4. **UDP-GAT: Unsupervised OCR Verification via Data Programming and Graph Attention Networks** — *VISAPP 2027* · [paper](https://zenodo.org/records/25424994/files/udp-gat-visapp2027.pdf?download=1) · [DOI](https://doi.org/10.5281/zenodo.25424994)
 5. **Right Answer, Wrong Pixels? — Matched-Twin Counterfactuals for Measuring and Training Evidence Use in Vision-Language Models** — *VISAPP 2027* · [paper](https://shikhar2004-prog.github.io/portfolio/papers/right-answer-wrong-pixels-visapp2027.pdf) · [code](https://github.com/Shikhar2004-prog/VISAPP2027-MATCH-Twins) · [DOI](https://doi.org/10.5281/zenodo.25422712)
 6. **Pixels over Priors (PoP): Debiasing Vision-Language Readers of Degraded Devanagari Words** — *VISAPP 2027* · [paper](https://shikhar2004-prog.github.io/portfolio/papers/pixels-over-priors-visapp2027.pdf) · [code](https://github.com/Shikhar2004-prog/PoP-VISAPP2027) · [DOI](https://doi.org/10.5281/zenodo.25422719)
 
