@@ -39,7 +39,7 @@ My research asks a simple question about document AI: *when an OCR system hands 
 
 | 🏆 Best Paper Award | ✅ Accepted papers | 📰 Journal-published | ⏳ Under review / submitted |
 |:---:|:---:|:---:|:---:|
-| **1** — BHASHA, AACL-IJCNLP 2025 | **7** | **1** — JIIP 2026 | **3** |
+| **1** — BHASHA, AACL-IJCNLP 2025 | **7** | **1** — JIIP 2026 | **4** |
 
 ### ✅ Accepted
 1. **LOCUS: Verifying OCR by Local Optimality over Counterfactual String Graphs** — *Journal of Innovative Image Processing (JIIP), 2026* · accepted & published · [code + demo](https://github.com/Shikhar2004-prog/LOCUS-OCR-Verification)
@@ -50,7 +50,7 @@ My research asks a simple question about document AI: *when an OCR system hands 
 6. **Pixels over Priors (PoP): Debiasing Vision-Language Readers of Degraded Devanagari Words** — *VISAPP 2027* · [paper](https://shikhar2004-prog.github.io/portfolio/papers/pixels-over-priors-visapp2027.pdf) · [code](https://github.com/Shikhar2004-prog/PoP-VISAPP2027) · [DOI](https://doi.org/10.5281/zenodo.25422719)
 7. **Learning Whom to Trust: Label-Free Anchored Aggregation of Radiology Report Metrics** — *HEALTHINF 2027* · [paper](https://zenodo.org/records/25469860/files/learning-whom-to-trust-healthinf2027.pdf?download=1) · [DOI](https://doi.org/10.5281/zenodo.25469860)
 
-Three more manuscripts on OCR verification, vision-language models and medical report evaluation are under review, submitted or in revision. Full list on my [portfolio](https://shikhar2004-prog.github.io/portfolio/#publications).
+Four more manuscripts, including the Hindi UDP-GAT journal paper at IET Image Processing, are under review, submitted or in revision. Full list on my [portfolio](https://shikhar2004-prog.github.io/portfolio/#publications).
 
 ## 📸 Highlights
 
@@ -90,7 +90,7 @@ Three more manuscripts on OCR verification, vision-language models and medical r
 | Project | What it does |
 |---|---|
 | [**LOCUS**](https://github.com/Shikhar2004-prog/LOCUS-OCR-Verification) | Verifies OCR by asking whether a string is the best explanation of its image among confusable alternatives. Average macro-F1 **0.954** across five benchmarks with 25 labelled words per class. Includes a no-install [live demo](https://shikhar2004-prog.github.io/portfolio/demos/locus/index.html). |
-| **UDP-GAT** | Catches real-word errors in low-resolution Hindi OCR with data programming and graph attention. F1 **0.965** fully supervised, 84% of errors caught without labels. |
+| **UDP-GAT** | Catches real-word errors in low-resolution Hindi OCR with data programming and graph attention. F1 **0.965** fully supervised, 84% of errors caught without labels. Includes a no-install [live demo](https://shikhar2004-prog.github.io/portfolio/demos/udpgat/index.html). |
 | **DiffPure-Reg** | Diffusion-based purification for robust medical regression: adversarial MAE cut by **64%** (56.67 → 20.05 yr) on chest X-rays. |
 | **Cervical spine fracture detection** | ViT-Base/16 on CT slices with Attention Rollout heatmaps: **98.6%** test accuracy. |
 
